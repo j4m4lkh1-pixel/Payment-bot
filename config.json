@@ -1,0 +1,40 @@
+{
+
+  "paypal": {
+    "title": "PayPal Payment",
+    "description": "F&F only, no notes! Screenshot when sent.",
+    "details": [
+      { "name": "PayPal Email", "value": "jkiptv8@gmail.com", "inline": false }
+
+  
+    ],
+    "color_hex": "#003087",
+    "logo_url": "https://www.paypalobjects.com/webstatic/icon/pp258.png",
+    "footer": "PayPal • Payments"
+  },
+
+  "banktransfer": {
+    "title": "Bank Transfer (Monzo)",
+    "description": "It will say incorrect name, proceed to continue anyway!",
+    "details": [
+      { "name": "Account Name", "value": "JkTv", "inline": false },
+      { "name": "Sort Code", "value": "04-00-05", "inline": true },
+      { "name": "Account Number", "value": "43282024", "inline": true },
+      { "name": "Reference", "value": "Books", "inline": false }
+    ],
+    "color_hex": "#FF0A5B",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Monzo_logo.svg/512px-Monzo_logo.svg.png",
+    "footer": "Bank Transfer • Monzo"
+  },
+
+  "applepay": {
+    "title": "Apple Pay",
+    "description": "Screenshot when sent.",
+    "details": [
+      { "name": "Apple Pay", "value": "https://monzo.me/jamalkhan40?h=ag3KjP", "inline": false }
+    ],
+    "color_hex": "#000000",
+    "logo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Apple_Pay_logo.svg/512px-Apple_Pay_logo.svg.png",
+    "footer": "Apple Pay"
+  }
+}
